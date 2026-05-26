@@ -1,0 +1,20 @@
+# 本地参考资料与历史上交包含个人信息，不进入公开仓库。
+/参考文件/
+/上交文件/
+
+# 旧的分散转换工具已合并到 asmcoe/，公开仓库只保留统一入口。
+/asm2coe/
+/coe2asm/
+
+# 构建与仿真中间产物。
+/build/
+/asmcoe/build/*
+*.bin
+*.elf
+*.o
+*.vcd
+
+# Python 本地环境与缓存。
+/.venv/
+__pycache__/
+*.py[cod]
